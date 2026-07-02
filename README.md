@@ -72,4 +72,4 @@ Model performance (MAE / RMSE / MAPE) is computed on a 12-week holdout and summa
 
 ## License
 
-MIT (or your preference — update this section)
+MIT License — feel free to use, modify, and share this project.
